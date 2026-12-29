@@ -11,6 +11,10 @@ Termlink is a **persistent, shared shelter simulation** set beneath Budapest. Ei
 
 You join as an Overseer alongside other visitors. You can support an intervention, follow a household, investigate a disputed ration or simply listen to the canteen. The residents have their own votes. The machinery has its own limits. The clock keeps running after you leave.
 
+![Vault 123 dashboard with nine residents, two generations and six resource gauges](screenshots/vault-status.png)
+
+*Vault 123 on 23 April 2080, after the shelter’s 30th cycle. All screenshots in this guide come from this live shift. The readings change as the simulation advances.*
+
 | Visitor briefing | What to expect |
 | --- | --- |
 | Setting | The Buda rock sector, the Danube and a fictional underground network beneath Budapest |
@@ -88,6 +92,10 @@ The most useful distinction in Termlink is between **what visitors requested** a
 | What can you inspect? | Three proposals and their described effects | The debate, three options, each vote and the reason behind it |
 | Where does the result appear? | At cycle close, followed by a new public ballot | In the completed day’s voting record |
 
+![Uplink ballot with three options for a salvaged tram relay](screenshots/community-ballot.png)
+
+*The Last Tram. Should a relay become an alarm, a spare part or a backup transmitter? The ballot was still open when this image was taken.*
+
 The web and Discord share the community tally. Visitors can support one intervention per cycle. In a tied **residents’ council** vote, the earliest listed option among those with the highest count wins. Workshop and scouting decisions have their own rules, so do not apply that tie-break everywhere.
 
 A council member can support a proposal that costs their own department supplies. Read the reason, then look at their relationships and earlier promises. In a three-day arc, a resident can raise an issue, defend it in a later debate and see the proposal tested on the third day. Look for the initiating resident and the opening day of the arc.
@@ -120,6 +128,10 @@ The automatic roster gives priority to the reactor, water purification and hydro
 - Extra shifts are conditional. With stock below 25, an operating plant must already cover consumption to qualify for overtime.
 - The workshop can spend one part to restore up to eight condition points. Without a repair vote it can select the worst sector below 45, provided resources and staff permit. A tied vote is a different situation from no votes.
 
+![Operations ledger showing power, water and food production and closing stock](screenshots/operations-ledger.png)
+
+*Read each column from the opening balance down to the closing stock. All three balances close at 100. A later event costs one point of energy, explaining the 99 on the dashboard.*
+
 <details>
 <summary><strong>Worked example · Why did nine breakfasts cost five units?</strong></summary>
 
@@ -137,9 +149,17 @@ The operating panel tracks alerts, reserve operation and progress through a rest
 
 The sector cameras reconstruct six rooms from the duty roster. Pause the sweep to inspect a subject, then compare the assignment with the resident’s own history. These are simulated views of the shelter.
 
+![Paused security camera showing the main gate floor plan and signal quality](screenshots/gate-camera.png)
+
+*Camera 01 is on hold at the main gate. The room is operational at 99% condition, with nobody recorded inside.*
+
 ## A life in the Vault
 
 A resident’s dossier connects the personal story to the operating record. Start with their role and family, open the recent medical curve, then search the log for a day on which their circumstances changed.
+
+![Resident cards for Arthur Vance, Evelyn Sterling and Dr. Alistair Mercer](screenshots/resident-roster.png)
+
+*The first two cards show Arthur and Evelyn naming each other as partners. Each card also links to a fuller file and personal history.*
 
 ### Growing up and taking responsibility
 
@@ -176,6 +196,10 @@ The civic record adds another layer. Weekly rules can favour rest, relief or sav
 
 On **PIAC**, compare the canteen price board with the wage, cash and debt columns. The board distinguishes regular supplies from restricted listings. Sales connect an item and price to a particular resident. Follow that person into their dossier, then check whether the wider distribution of wealth changed.
 
+![Canteen price board showing supplies, restricted items and recent sales](screenshots/canteen-market.png)
+
+*A shared fund of 299 caps sits above the price board. The sales record below identifies who bought the Sugar Bombs.*
+
 The station’s industry and society tools also expose cooperatives, transfers and interest groups. A rise in market turnover can coincide with a wider wealth gap. The time series lets you check both over the same period.
 
 ### What survives a decision?
@@ -195,6 +219,10 @@ Each completed log entry offers four ways to read the same day.
 | **Esemény** · Event | What happened, and which problem reached the council? |
 | **Tanácsi vita** · Council debate | Who spoke, what did they want and whom did they challenge? |
 | **Szavazás** · Voting | How did each adult vote, why, and what followed? |
+
+![Day 30 Black Box reconstruction with the first of six sectors selected](screenshots/black-box.png)
+
+*The main gate appears again in the day’s reconstruction. Here you can see the repair entry alongside the shift record.*
 
 In **Black Box**, playback advances through sectors at four-second intervals. Use the arrow controls to revisit a reading. The **Δ** symbol marks a change over the day. Check dates on maintenance notes. A trace can predate the shift being replayed.
 
@@ -239,6 +267,10 @@ The shelter has several channels. Knowing who can hear each one helps explain wh
 | **Wasteland band** | Outside broadcasts | Explore the stations on the outside-world panel and compare them with local conditions. |
 | **Hírlap** · Bulletin | The public editor | Read the published account, then compare it with the council record and other witnesses. |
 
+![Deep Line switchboard linking Vault 123, F4, Kőbánya, Csepel and the Buda workshop](screenshots/deep-line.png)
+
+*The station diagram and status labels show which links are ready. The archived canteen line below gives the operator a chance to respond.*
+
 Public radio allows one message per hour, up to 140 characters. Where supported, you can select or dictate a response and confirm it separately. A broadcast can influence the story, but it does not execute a command.
 
 **Privacy reminder.** Radio is public. Do not send personal information, credentials or private contact details. Conversation history may be held temporarily and supplied to an AI model when that feature is enabled. The service uses pseudonymous identifiers for participation and abuse prevention.
@@ -246,6 +278,10 @@ Public radio allows one message per hour, up to 140 characters. Where supported,
 ## Beyond the gate
 
 The [Vault 123 introduction](https://termlink.krekor.hu/vault-123.html) places the first shelter in the Buda rock sector. The outside-world display uses a schematic Budapest map, terrain contours, weather and the Danube to give the underground story a geographical setting.
+
+![Green radar map of Buda and Pest with ten numbered locations and Csepel selected](screenshots/budapest-radar.png)
+
+*The Danube divides the map. Selecting point 4 highlights Csepel and its 33% danger reading for this shift.*
 
 ### Remote expeditions
 
@@ -275,6 +311,10 @@ Authorization is specific to the shelter. A successor starts with its own record
 
 **KUTATÁS** connects the history of the shelter with its experiments. Check the starting observation, the date of the follow-up and whether the effect is still active.
 
+![Research panel with the Danube water level history and the VT62 research register](screenshots/danube-research.png)
+
+*The river station dates its last reliable measurement. Check that date before using the graph to interpret current conditions.*
+
 - **Patent office.** A new invention may appear every nine days, up to six in total. Inventions can help their field every four days, subject to resource limits and emergency rules.
 - **Anomaly records.** Fictional conditions include Echo Mutation, Phosphorescent Skin, Ghoulification, Third Eye, Steel Skin, Night Vision and an FEV anomaly. Read an individual’s medical observations alongside the shelter-wide radiation trend.
 - **VT62.** This optional fictional family-line experiment records control cases and variants. Its follow-ups occur on days one, three and seven after the event. A blank future observation means the checkpoint has not yet been reached.
@@ -283,6 +323,10 @@ Authorization is specific to the shelter. A successor starts with its own record
 ### Reading a time series
 
 Open **Idősor** and select a resource, population, wealth gap or market turnover. Choose the last 7, 30 or 90 recorded days, or set endpoints A and B. Read the endpoint difference, then inspect the intervening days. Two equally healthy endpoints can hide a serious shortage in the middle.
+
+![Population history with a step from eight to nine residents and a generational breakdown](screenshots/population-history.png)
+
+*One step in the population curve marks a new generation. The breakdown below shows eight first-generation residents and one in the second.*
 
 For a useful comparison, pick the date a workshop repair was approved. Check output before the repair, at the next close and three days later. Then inspect who staffed the plant. A repaired machine and an exhausted workforce can tell very different stories.
 
@@ -338,6 +382,10 @@ Open **PARANCSSOR** and type `HELP`. The console is part of the fiction. Its fil
 | `DIAGNOSTICS` · `HOLOTAPES` | Inspect statistics or the archive |
 | `DIR` · `CD SYS` · `TYPE ECHO.BAD` | Explore the terminal’s fictional file system |
 | `CD ..` · `CLS` | Move up a directory or clear the display |
+
+![RobCo terminal displaying HELP and the command shortcuts](screenshots/command-console.png)
+
+*The console after entering HELP. The shortcut buttons below the prompt offer another way to navigate.*
 
 ### Sound, motion and readability
 
@@ -410,4 +458,4 @@ Termlink is interactive fiction. The shelter, human behaviour, experiments, medi
 
 Termlink is an independent, Hungarian-language fan project inspired by Fallout. It is not affiliated with or endorsed by the franchise owners. Third-party names and assets remain the property of their respective owners.
 
-This public repository contains the visitor guide only. Termlink is closed source. The server implementation, deployment tools, private records and operator workspace remain outside this repository. No open-source license is granted.
+This public repository contains the visitor guide and screenshots of the public interface. Termlink is closed source. The server implementation, deployment tools, private records and operator workspace remain outside this repository. No open-source license is granted.
