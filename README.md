@@ -279,6 +279,20 @@ Public radio allows one message per hour, up to 140 characters. Where supported,
 
 The [Vault 123 introduction](https://termlink.krekor.hu/vault-123.html) places the first shelter in the Buda rock sector. Open [KÜLVILÁG · BUDAPEST-2277](https://termlink.krekor.hu/?section=15) to see what lies above the shelter.
 
+### BUDAPEST-2277 · Surface intelligence R3
+
+![Fullscreen Budapest map with faction borders, amber radiation zones and the scout at the gate](screenshots/budapest-surface-r3.png)
+
+Open **KÜLVILÁG** and choose **TELJES KÉPERNYŐ** to expand the map. Use **BEZÁRÁS** to return to the reports. The map stays open when the shelter advances to its next shift.
+
+| Layer | What changes during play |
+|---|---|
+| **FRAKCIÓK** | Each coloured district belongs to the faction holding the nearest route site. A takeover changes the colour and the counts in the legend. Select a site for its current risk and owner. District boundaries are approximate. |
+| **RAD** | Four zones expand and change colour with the shelter radiation index, local danger and dust storms. The legend shows modelled scores for the simulation. |
+| **ROBOT** | The yellow beacon rests at the gate between missions. On a trip, **BEMÉRÉS** frames the route and shows the destination, travel phase and expected return shift. The position is estimated from the shift clock and mission duration, with a five-second update while the map is visible. |
+
+Try `LAYER FACTIONS` or `LAYER ROBOT` in the terminal. The search accepts `SCAN Gellért hegy` and `SCAN Gellert-hegy` alike.
+
 ### BUDAPEST-2277 in 3D
 
 ![Budapest in green phosphor with Parliament selected and the metro overlay enabled](screenshots/budapest-2277.png)
@@ -289,7 +303,7 @@ Try typing **SCAN Parlament** in **PARANCSSOR**. The camera moves to the riverba
 |---|---|
 | **SCAN / Helyszínek** | Jump to any of eleven landmarks. Ten share their selection with the original radar. Menedék-036 at Szabadság tér is an extra map landmark. |
 | **METRO** | Dim the buildings and select a station on the approximate M1–M4 lines. |
-| **RAD** | Reveal fictional radiation zones around the Danube, Csepel and Kelenföld. |
+| **RAD** | Compare changing radiation zones along the Danube, in Csepel and in Kelenföld. |
 | **RESET NÉZET** | Clear the selection and return to the downtown overview. |
 
 The command line also accepts `LAYER METRO`, `LAYER RAD` and `MAP RESET`. Your browser remembers the camera, selected site and overlays. Try switching between green, amber and Vault-Tec blue while the map is open.
@@ -438,13 +452,13 @@ These are proposed directions. Priorities may change as the simulation evolves, 
 
 | Area | What could come next |
 |---|---|
-| **Living Budapest** | Watch faction borders move after a takeover. Compare past shifts, trade routes, storms and changing radiation levels. |
+| **Living Budapest** | Replay previous shifts and compare faction control, trade routes and storm paths over time. |
 | **Landmarks** | Explore custom ruins of Parliament, the Chain Bridge and the Csepel industrial district. |
-| **Robot expeditions** | Track a scout on the map, compare battery reserves with the return journey and choose when to recall it. |
+| **Robot expeditions** | Compare battery reserves with the return journey and choose when to recall a scout. |
 | **Inside the vault** | Inspect a 3D cutaway of the shelter, from the gate to the reactor, and locate equipment failures by room. |
 | **Residents** | Follow a family across generations, trace alliances and see how a remembered favour shapes later decisions. |
 | **Trade and other shelters** | Investigate how shortages affect caravan prices and how separate vaults might exchange supplies. |
-| **Terminal and accessibility** | Add command completion, searchable history, full-screen maps and adaptive graphics for lower-powered devices. |
+| **Terminal and accessibility** | Add command completion, searchable history and adaptive graphics for lower-powered devices. |
 
 ## Visitor questions
 
