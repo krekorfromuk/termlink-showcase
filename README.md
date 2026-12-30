@@ -279,19 +279,31 @@ Public radio allows one message per hour, up to 140 characters. Where supported,
 
 The [Vault 123 introduction](https://termlink.krekor.hu/vault-123.html) places the first shelter in the Buda rock sector. Open [KÜLVILÁG · BUDAPEST-2277](https://termlink.krekor.hu/?section=15) to see what lies above the shelter.
 
-### BUDAPEST-2277 · Surface intelligence R3
+### BUDAPEST-2277 · Surface intelligence R4
 
-![Fullscreen Budapest map with faction borders, amber radiation zones and the scout at the gate](screenshots/budapest-surface-r3.png)
+![The radioactivity dome above the Danube crossing, with the faction map visible behind the wireframe](screenshots/budapest-dome-r4.png)
 
-Open **KÜLVILÁG** and choose **TELJES KÉPERNYŐ** to expand the map. Use **BEZÁRÁS** to return to the reports. The map stays open when the shelter advances to its next shift.
+Open [KÜLVILÁG](https://termlink.krekor.hu/?section=15), select **TELJES KÉPERNYŐ** and turn on **RAD**. Choose **Dunai átkelő** below the map. Rotate the view to see the wireframe hemisphere around the crossing. The domes grow with the shelter radiation index, local danger and dust storms. They describe the fictional setting.
 
-| Layer | What changes during play |
+**Try a shift replay.** Turn on **FRAKCIÓK**, **EVENTS** and **HISTORY**. Scrub through up to 30 previous snapshots of the current vault or select **LEJÁTSZÁS**. Watch the route owners, local risk scores and weather change. **ÉLŐ** returns to the current shift. The archive is read-only. Outside the map, the shelter controls stay live.
+
+![Budapest tactical overview showing the Danube, territories and radiation zones](screenshots/budapest-surface-r4.png)
+
+| Layer | What to look for |
 |---|---|
-| **FRAKCIÓK** | Each coloured district belongs to the faction holding the nearest route site. A takeover changes the colour and the counts in the legend. Select a site for its current risk and owner. District boundaries are approximate. |
-| **RAD** | Four zones expand and change colour with the shelter radiation index, local danger and dust storms. The legend shows modelled scores for the simulation. |
-| **ROBOT** | The yellow beacon rests at the gate between missions. On a trip, **BEMÉRÉS** frames the route and shows the destination, travel phase and expected return shift. The position is estimated from the shift clock and mission duration, with a five-second update while the map is visible. |
+| **FRAKCIÓK** | Six factions control ten sites. The colours follow actual ownership in the simulation. The schematic boundaries follow the river, crossings and road corridors. |
+| **EVENTS** | Read the surface report, recent takeovers and warnings for routes at 70% danger or higher. |
+| **THREAT** | Compare the yellow and red areas of the risk heatmap with the individual route reports. |
+| **ROBOT** | **BEMÉRÉS** locates the gate or frames the current mission. The scout follows a stored street route. Its position is estimated from the server clock and return shift. |
+| **TRADE** | Follow the gold caravan markers along five modelled supply corridors. Their motion illustrates travel conditions. |
+| **WEATHER** | Watch drifting radioactive clouds, fog, acid rain and storms. The weather type comes from the simulation. Cloud paths are illustrative. |
+| **SIGNAL** | Locate the current broadcast, a simulated unidentified source and any available echo. |
+| **VAULT** | Find the current shelter gate and the fictional Menedék-036 at Szabadság tér. |
+| **METRO** | Inspect stations and interchanges beneath the surface. |
 
-Try `LAYER FACTIONS` or `LAYER ROBOT` in the terminal. The search accepts `SCAN Gellért hegy` and `SCAN Gellert-hegy` alike.
+Switch between **ÉJSZAKA** and **NAPPAL** for night and daylight palettes. **BEZÁRÁS** closes the expanded view. The terminal accepts commands such as `LAYER TRADE`, `LAYER HISTORY` and `SCAN Gellért hegy`.
+
+Street paths were calculated with [OSRM](https://project-osrm.org/) using [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) data under the ODbL. The paths are stored locally. Mission locations and road conditions belong to the simulation.
 
 ### BUDAPEST-2277 in 3D
 
@@ -452,9 +464,9 @@ These are proposed directions. Priorities may change as the simulation evolves, 
 
 | Area | What could come next |
 |---|---|
-| **Living Budapest** | Replay previous shifts and compare faction control, trade routes and storm paths over time. |
+| **Living Budapest** | Compare longer periods and explore how a change of control affects the price of supplies. |
 | **Landmarks** | Explore custom ruins of Parliament, the Chain Bridge and the Csepel industrial district. |
-| **Robot expeditions** | Compare battery reserves with the return journey and choose when to recall a scout. |
+| **Robot expeditions** | Compare battery reserves with the return journey, manage repairs and decide when to recall a scout. |
 | **Inside the vault** | Inspect a 3D cutaway of the shelter, from the gate to the reactor, and locate equipment failures by room. |
 | **Residents** | Follow a family across generations, trace alliances and see how a remembered favour shapes later decisions. |
 | **Trade and other shelters** | Investigate how shortages affect caravan prices and how separate vaults might exchange supplies. |
