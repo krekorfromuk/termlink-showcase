@@ -25,7 +25,7 @@ You join as an Overseer alongside other visitors. You can support an interventio
 | Edition covered | 0079.8 · SOP2 · VT62. Examples below illustrate the rules. Live readings change with each cycle. |
 
 **Choose a route**  
-[First visit](#first-visit) · [All 18 screens](#terminal-directory) · [Time](#the-shelter-clock) · [Votes](#two-ballots-and-one-shared-outcome) · [Operations](#keeping-the-shelter-running) · [Residents](#a-life-in-the-vault) · [Society](#society-and-the-economy) · [Investigations](#investigate-a-shift) · [Radio](#voices-on-the-wire) · [Budapest](#beyond-the-gate) · [Research](#research-and-inventions) · [Career](#discord-and-career) · [Controls](#using-the-terminal) · [AI and continuity](#how-a-day-becomes-history) · [FAQ](#visitor-questions)
+[First visit](#first-visit) · [All 18 screens](#terminal-directory) · [Time](#the-shelter-clock) · [Votes](#two-ballots-and-one-shared-outcome) · [Operations](#keeping-the-shelter-running) · [Residents](#a-life-in-the-vault) · [Society](#society-and-the-economy) · [Investigations](#investigate-a-shift) · [Radio](#voices-on-the-wire) · [Budapest](#beyond-the-gate) · [Research](#research-and-inventions) · [Career](#discord-and-career) · [Controls](#using-the-terminal) · [AI and continuity](#how-a-day-becomes-history) · [Roadmap](#development-roadmap) · [FAQ](#visitor-questions)
 
 ## First visit
 
@@ -61,7 +61,7 @@ The Hungarian names below match the navigation bar. On a smaller screen, open th
 | 13 | **ÜZEMNAPLÓ** · Operations | Reconcile production and ration slips, check staffing and inspect the shelter’s operating procedures. |
 | 14 | **PARANCSSOR** · Command line | Navigate through a simulated terminal, recall earlier commands and explore fictional files. |
 | 15 | **PIAC** · Market | Compare prices, stock, sales, wages, cash, debt and the shared fund. |
-| 16 | **KÜLVILÁG** · Outside world | Read the Budapest radar, local weather, expedition progress and wider world chronology. |
+| 16 | **KÜLVILÁG** · Outside world | Explore 3D Budapest, compare radar reports and follow expeditions, weather and world history. |
 | 17 | **HÍRLAP** · Newspaper | Read the public bulletin and compare its editorial choices with the official record. |
 | 18 | **KARRIER** · Career | Link a Discord profile, follow a resident, make predictions and check awards and rankings. |
 
@@ -277,7 +277,26 @@ Public radio allows one message per hour, up to 140 characters. Where supported,
 
 ## Beyond the gate
 
-The [Vault 123 introduction](https://termlink.krekor.hu/vault-123.html) places the first shelter in the Buda rock sector. The outside-world display uses a schematic Budapest map, terrain contours, weather and the Danube to give the underground story a geographical setting.
+The [Vault 123 introduction](https://termlink.krekor.hu/vault-123.html) places the first shelter in the Buda rock sector. Open [KÜLVILÁG · BUDAPEST-2277](https://termlink.krekor.hu/?section=15) to see what lies above the shelter.
+
+### BUDAPEST-2277 in 3D
+
+![Budapest in green phosphor with Parliament selected and the metro overlay enabled](screenshots/budapest-2277.png)
+
+Try typing **SCAN Parlament** in **PARANCSSOR**. The camera moves to the riverbank and the report identifies the faction in control and the current danger level. Pick a building to inspect its coordinates and estimated height.
+
+| Control | What to look for |
+|---|---|
+| **SCAN / Helyszínek** | Jump to any of eleven landmarks. Ten share their selection with the original radar. Menedék-036 at Szabadság tér is an extra map landmark. |
+| **METRO** | Dim the buildings and select a station on the approximate M1–M4 lines. |
+| **RAD** | Reveal fictional radiation zones around the Danube, Csepel and Kelenföld. |
+| **RESET NÉZET** | Clear the selection and return to the downtown overview. |
+
+The command line also accepts `LAYER METRO`, `LAYER RAD` and `MAP RESET`. Your browser remembers the camera, selected site and overlays. Try switching between green, amber and Vault-Tec blue while the map is open.
+
+[MapLibre GL JS](https://maplibre.org/) renders [OpenFreeMap](https://openfreemap.org/) tiles based on OpenMapTiles and [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). The simulation supplies the faction and danger reports. If 3D rendering or tile access is unavailable, expand **Felszíni radar · 2D** below the map.
+
+### Reading the surface radar
 
 ![Green radar map of Buda and Pest with ten numbered locations and Csepel selected](screenshots/budapest-radar.png)
 
@@ -412,6 +431,20 @@ Authorized operators can review system health, pending instructions, model usage
 An experiment can close at day 1,000, when the last human resident dies, or following an authorized early closure. The successor shelter receives a fresh protocol. The new population faces a different experiment while records of previous shelters remain available through **HOLOSZALAG**.
 
 After two shelters have closed, compare the same numbered day in both histories. Look at population, resources and the choice that occupied the council. The most interesting comparison may be which problem one community escaped and the other inherited.
+
+## Development roadmap
+
+These are proposed directions. Priorities may change as the simulation evolves, and there are no fixed release dates.
+
+| Area | What could come next |
+|---|---|
+| **Living Budapest** | Watch faction borders move after a takeover. Compare past shifts, trade routes, storms and changing radiation levels. |
+| **Landmarks** | Explore custom ruins of Parliament, the Chain Bridge and the Csepel industrial district. |
+| **Robot expeditions** | Track a scout on the map, compare battery reserves with the return journey and choose when to recall it. |
+| **Inside the vault** | Inspect a 3D cutaway of the shelter, from the gate to the reactor, and locate equipment failures by room. |
+| **Residents** | Follow a family across generations, trace alliances and see how a remembered favour shapes later decisions. |
+| **Trade and other shelters** | Investigate how shortages affect caravan prices and how separate vaults might exchange supplies. |
+| **Terminal and accessibility** | Add command completion, searchable history, full-screen maps and adaptive graphics for lower-powered devices. |
 
 ## Visitor questions
 
