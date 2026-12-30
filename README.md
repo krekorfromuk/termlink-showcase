@@ -71,7 +71,7 @@ Termlink keeps three kinds of time. A **cycle** is one processing turn. A **shel
 
 | Default rhythm | Meaning |
 | --- | --- |
-| 3 real hours | Default turn interval, day and night |
+| 3 or 6 real hours | The default interval doubles for shifts starting at or after 01:00 and before 07:00 Budapest time |
 | 12 cycles | One fictional year at the default setting |
 | 3 shelter days | A recurring story arc moves through discovery, debate and a practical trial |
 | 1,000 shelter days | Scheduled end of a full experiment, if the population survives |
@@ -258,7 +258,7 @@ Some evidence records offer a time-limited jury decision. A visitor can submit o
 
 ### Following a conversation
 
-Look for **speaker → other participants** in the intercom feed and the daily replay. Each line carries a Budapest timestamp and a sector. A reply arrives a few seconds after the opening line. Conversations are spread across the three-hour shift. Older recordings retain their original labels.
+Look for **speaker → other participants** in the intercom feed and the daily replay. Each line carries a Budapest timestamp and a sector. A reply arrives a few seconds after the opening line. Conversations are spread across the shift. Older recordings retain their original labels.
 
 A Python worker looks for adults who have had less airtime. Their skills, earlier broadcasts and the supply readings help them choose a subject. If the water reserve runs low, listen for a request to check the filters. An agreement to help is still a promise. Check the next shift report to see what happened.
 
