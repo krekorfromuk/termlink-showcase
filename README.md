@@ -71,8 +71,7 @@ Termlink keeps three kinds of time. A **cycle** is one processing turn. A **shel
 
 | Default rhythm | Meaning |
 | --- | --- |
-| 3 real hours | Usual interval between processing turns |
-| 01:00–07:00 in Budapest | A new interval calculated during this window is twice as long |
+| 3 real hours | Default turn interval, day and night |
 | 12 cycles | One fictional year at the default setting |
 | 3 shelter days | A recurring story arc moves through discovery, debate and a practical trial |
 | 1,000 shelter days | Scheduled end of a full experiment, if the population survives |
@@ -257,6 +256,12 @@ Some evidence records offer a time-limited jury decision. A visitor can submit o
 
 ## Voices on the wire
 
+### Following a conversation
+
+Look for **speaker → other participants** in the intercom feed and the daily replay. Each line carries a Budapest timestamp and a sector. A reply arrives a few seconds after the opening line. Conversations are spread across the three-hour shift. Older recordings retain their original labels.
+
+A Python worker looks for adults who have had less airtime. Their skills, earlier broadcasts and the supply readings help them choose a subject. If the water reserve runs low, listen for a request to check the filters. An agreement to help is still a promise. Check the next shift report to see what happened.
+
 The shelter has several channels. Knowing who can hear each one helps explain why a rumour and an official report can disagree.
 
 | Channel | Who is speaking? | How to use it |
@@ -440,6 +445,14 @@ You can choose an opening screen and pin frequently used panels. Quiet hours run
 
 ## How a day becomes history
 
+### The Budapest Lore Bible
+
+On day 36, the official experiment in Vault 123 measured sugar consumption against UV exposure. Everyone had to smile during crackling radio bulletins. That cheerful rule belongs to this particular shelter. A successor can receive an entirely different charter.
+
+The Lore Bible gives Gemini a short account of local history and defines how the Python simulation handles evidence. In the separate simulation lab, the World Arbiter checks proposals against the participants and their votes. The Chronicler distinguishes eyewitness memories from stories passed down through generations. A rumour can become a legend without ever becoming a verified fact.
+
+The public terminal runs one clock. Its Python dialogue worker shares the lab’s decision rules and leaves supplies, births and the official record to the main simulation.
+
 **Before the turn**, the simulation brings together the current population, the last shifts, supplies, injuries, relationships, ongoing disputes, visitor decisions and pending instructions.
 
 **During the turn**, Gemini can propose an episode with a headline, debate, reasons for votes, work suggestions, intercom scenes and a short chronicle. The application checks that speakers exist, eligible voters are accounted for, required observations are present and the story fits the chronology. A second model can receive feedback when a proposal fails a check.
@@ -464,6 +477,7 @@ These are proposed directions. Priorities may change as the simulation evolves, 
 
 | Area | What could come next |
 |---|---|
+| **Oral history** | Follow a rumour back to its first public broadcast and compare later versions. |
 | **Living Budapest** | Compare longer periods and explore how a change of control affects the price of supplies. |
 | **Landmarks** | Explore custom ruins of Parliament, the Chain Bridge and the Csepel industrial district. |
 | **Robot expeditions** | Compare battery reserves with the return journey, manage repairs and decide when to recall a scout. |
