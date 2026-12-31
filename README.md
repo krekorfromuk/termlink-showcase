@@ -258,6 +258,8 @@ Some evidence records offer a time-limited jury decision. A visitor can submit o
 
 ### Following a conversation
 
+**R4.1 maintenance update.** Live conversations now appear above the collapsible shift reports. New broadcasts use resident IDs to distinguish people with the same name. The dialogue worker varies its wording when a shortage persists. It recognises dates separately from map and gate codes. The map header follows the shelter calendar. If the career panel loses its connection, use **Kapcsolat újrapróbálása** to retry.
+
 Look for **speaker → other participants** in the intercom feed and the daily replay. Each line carries a Budapest timestamp and a sector. A reply arrives a few seconds after the opening line. Conversations are spread across the shift. Older recordings retain their original labels.
 
 A Python worker looks for adults who have had less airtime. Their skills, earlier broadcasts and the supply readings help them choose a subject. If the water reserve runs low, listen for a request to check the filters. An agreement to help is still a promise. Check the next shift report to see what happened.
@@ -282,35 +284,35 @@ Public radio allows one message per hour, up to 140 characters. Where supported,
 
 ## Beyond the gate
 
-The [Vault 123 introduction](https://termlink.krekor.hu/vault-123.html) places the first shelter in the Buda rock sector. Open [KÜLVILÁG · BUDAPEST-2277](https://termlink.krekor.hu/?section=15) to see what lies above the shelter.
+The [Vault 123 introduction](https://termlink.krekor.hu/vault-123.html) places the first shelter in the Buda rock sector. Open [KÜLVILÁG · Budapest](https://termlink.krekor.hu/?section=15) to see what lies above the shelter.
 
-### BUDAPEST-2277 · Surface intelligence R4
+### Budapest · Surface intelligence R4.1
 
 ![The radioactivity dome above the Danube crossing, with the faction map visible behind the wireframe](screenshots/budapest-dome-r4.png)
 
-Open [KÜLVILÁG](https://termlink.krekor.hu/?section=15), select **TELJES KÉPERNYŐ** and turn on **RAD**. Choose **Dunai átkelő** below the map. Rotate the view to see the wireframe hemisphere around the crossing. The domes grow with the shelter radiation index, local danger and dust storms. They describe the fictional setting.
+Open [KÜLVILÁG](https://termlink.krekor.hu/?section=15), select **TELJES KÉPERNYŐ**, expand **Térképrétegek** on smaller screens and turn on **RAD**. Choose **Dunai átkelő** below the map. Rotate the view to see the wireframe hemisphere around the crossing. The domes grow with the shelter radiation index, local danger and dust storms. They describe the fictional setting.
 
-**Try a shift replay.** Turn on **FRAKCIÓK**, **EVENTS** and **HISTORY**. Scrub through up to 30 previous snapshots of the current vault or select **LEJÁTSZÁS**. Watch the route owners, local risk scores and weather change. **ÉLŐ** returns to the current shift. The archive is read-only. Outside the map, the shelter controls stay live.
+**Try a shift replay.** Turn on **FRAKCIÓK**, **ESEMÉNYEK** and **ELŐZMÉNYEK**. Scrub through up to 30 previous snapshots of the current vault or select **LEJÁTSZÁS**. Watch the route owners, local risk scores and weather change. **ÉLŐ** returns to the current shift. The archive is read-only. Outside the map, the shelter controls stay live.
 
 ![Budapest tactical overview showing the Danube, territories and radiation zones](screenshots/budapest-surface-r4.png)
 
 | Layer | What to look for |
 |---|---|
 | **FRAKCIÓK** | Six factions control ten sites. The colours follow actual ownership in the simulation. The schematic boundaries follow the river, crossings and road corridors. |
-| **EVENTS** | Read the surface report, recent takeovers and warnings for routes at 70% danger or higher. |
-| **THREAT** | Compare the yellow and red areas of the risk heatmap with the individual route reports. |
+| **ESEMÉNYEK** | Read the surface report, recent takeovers and warnings for routes at 70% danger or higher. |
+| **VESZÉLY** | Compare the yellow and red areas of the risk heatmap with the individual route reports. |
 | **ROBOT** | **BEMÉRÉS** locates the gate or frames the current mission. The scout follows a stored street route. Its position is estimated from the server clock and return shift. |
-| **TRADE** | Follow the gold caravan markers along five modelled supply corridors. Their motion illustrates travel conditions. |
-| **WEATHER** | Watch drifting radioactive clouds, fog, acid rain and storms. The weather type comes from the simulation. Cloud paths are illustrative. |
-| **SIGNAL** | Locate the current broadcast, a simulated unidentified source and any available echo. |
-| **VAULT** | Find the current shelter gate and the fictional Menedék-036 at Szabadság tér. |
-| **METRO** | Inspect stations and interchanges beneath the surface. |
+| **KARAVÁNOK** | Follow the gold caravan markers along five modelled supply corridors. Their motion illustrates travel conditions. |
+| **IDŐJÁRÁS** | Watch drifting radioactive clouds, fog, acid rain and storms. The weather type comes from the simulation. Cloud paths are illustrative. |
+| **JEL** | Locate the current broadcast, a simulated unidentified source and any available echo. |
+| **MENEDÉK** | Find the current shelter gate and the fictional Menedék-036 at Szabadság tér. |
+| **METRÓ** | Inspect stations and interchanges beneath the surface. |
 
 Switch between **ÉJSZAKA** and **NAPPAL** for night and daylight palettes. **BEZÁRÁS** closes the expanded view. The terminal accepts commands such as `LAYER TRADE`, `LAYER HISTORY` and `SCAN Gellért hegy`.
 
 Street paths were calculated with [OSRM](https://project-osrm.org/) using [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) data under the ODbL. The paths are stored locally. Mission locations and road conditions belong to the simulation.
 
-### BUDAPEST-2277 in 3D
+### Budapest in 3D
 
 ![Budapest in green phosphor with Parliament selected and the metro overlay enabled](screenshots/budapest-2277.png)
 
@@ -319,7 +321,7 @@ Try typing **SCAN Parlament** in **PARANCSSOR**. The camera moves to the riverba
 | Control | What to look for |
 |---|---|
 | **SCAN / Helyszínek** | Jump to any of eleven landmarks. Ten share their selection with the original radar. Menedék-036 at Szabadság tér is an extra map landmark. |
-| **METRO** | Dim the buildings and select a station on the approximate M1–M4 lines. |
+| **METRÓ** | Dim the buildings and select a station on the approximate M1–M4 lines. |
 | **RAD** | Compare changing radiation zones along the Danube, in Csepel and in Kelenföld. |
 | **RESET NÉZET** | Clear the selection and return to the downtown overview. |
 
