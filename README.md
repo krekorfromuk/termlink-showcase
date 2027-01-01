@@ -1,7 +1,42 @@
 # Termlink
 ### Vault 123 · Budapest · A field guide for the incoming Overseer
 
-**[Enter the live terminal](https://termlink.krekor.hu/)  ·  [English introduction](https://termlink.krekor.hu/en.html)  ·  [Hungarian handbook](https://termlink.krekor.hu/lexikon.html)**
+**[Watch the Living Vault](https://termlink.krekor.hu/) · [Classic terminal](https://termlink.krekor.hu/?terminal=1) · [Vote](https://termlink.krekor.hu/?section=4)  ·  [English introduction](https://termlink.krekor.hu/en.html)  ·  [Hungarian handbook](https://termlink.krekor.hu/lexikon.html)**
+
+## Inside the Living Vault
+
+![Live Vault 123 in cycle 50, with the Budapest skyline, the Hungarian flag, the canteen and the reactor](screenshots/living-vault.jpg)
+
+At **19:44 in Budapest**, Arthur Vance is taking a meal break. Dr. Alistair Mercer is sharing dinner with Beatrice Miller. The Intercom log still shows a conversation between Clara Jenkins and Arthur from 19:22. The canteen has moved on, but you can scroll back and read what they said.
+
+That is one moment from **Vault 123, cycle 50**, captured on the live site. Open it now and you may find a different shift, a different generation, or another shelter altogether.
+
+### Follow someone through the shelter
+
+1. **Pick a name.** Search the roster by name, workplace or activity. Select a resident and press **Lakó követése** to keep the camera with them. Open **Személyi akta** to see the history behind their current assignment.
+2. **Watch the route.** The surface overlooks Budapest. Below the gate, ten main levels connect through corridors and a lift shaft. The roster changes from a room name to **Folyosó** or **Felvonó** as someone travels. Try the indoor promenade on B05, then return to the canteen on B02.
+3. **Look for the details.** The entrance carries the current shelter number and a Hungarian flag. Two dozen room illustrations include the nursery, seed bank, clinic, studio and council chamber. Walking, repairs and watering have animated frames. Reading, eating, treatment and sleep have their own visual cues.
+4. **Listen in.** Intercom shows the broadcast time, sector, speaker and conversation partners where known. A newly published line can appear over its speaker. The log remains available after the bubble fades.
+5. **Make a decision.** [Open the ballot](https://termlink.krekor.hu/?section=4) to weigh the current proposals, or [enter the classic terminal](https://termlink.krekor.hu/?terminal=1) for the full set of 18 screens. Select **Vault** to return.
+
+On a phone, drag the view to explore, use the level selector to jump between floors, and choose **Nagyítás** for a closer look. **Mozgás leállítása** pauses animation on your screen. The shared clock keeps running.
+
+### Lights out in Budapest
+
+| Mobile view · live capture | Night shift · local simulation fixture |
+|:---:|:---:|
+| <img src="screenshots/living-vault-mobile.jpg" width="205" alt="Mobile Vault with the floor selector and resident list"> | <img src="screenshots/living-vault-night.jpg" width="650" alt="Night test at 23:00 with sleeping residents in dim quarters"> |
+
+Between **22:00 and 06:00 Budapest time**, eligible residents return to their beds. The server records sleep and reduces fatigue once per completed quarter hour. That record survives a restart. Medical care, isolation and authorized scouting take precedence. At night, automated production depends on equipment condition and power. A damaged water plant can still leave the shelter short by morning.
+
+The surface changes with the time of day. A view of the city does not grant anyone permission to leave. The shelter's gate rules still apply.
+
+### What drives the scene today?
+
+The simulation supplies the roster, assignments, resource balances and published dialogue. The browser and Discord share a clock-based route calculation for short breaks. These trips are scheduled. Residents choosing their own destination and conversation partner are part of the [next design](#development-roadmap).
+
+The story generator receives a rotating selection of personal goals and recent work records. The local fallback can draw on the last shift and actual supplies. Evening broadcasts are scheduled to finish before quiet hours. A council promise still needs a recorded outcome before it counts as fulfilled.
+
 
 > **Shift handover** · A fictional example
 >
@@ -18,7 +53,7 @@ You join as an Overseer alongside other visitors. You can support an interventio
 | Visitor briefing | What to expect |
 | --- | --- |
 | Setting | The Buda rock sector, the Danube and a fictional underground network beneath Budapest |
-| Format | A browser terminal with a shared timeline, timed broadcasts and a Discord companion |
+| Format | A live pixel-art shelter and browser terminal with a shared timeline, timed broadcasts and a Discord companion |
 | Language | Hungarian interface and stories. This guide pairs English explanations with the labels on screen. |
 | Time commitment | A few minutes to inspect a shift and vote, several visits to follow a case, generations to see a community change |
 | Access | Public reading and participation, optional Discord-linked career, separate restricted HQ |
@@ -31,7 +66,7 @@ You join as an Overseer alongside other visitors. You can support an interventio
 
 **Try following a single drop of water.** This short route connects the main screens without requiring you to understand every instrument.
 
-1. Open **ÁLLAPOT** and find **Víz**. Read the arrow as well as the number. A comfortable reserve can hide a decline.
+1. Select **Terminál**, then open **ÁLLAPOT** and find **Víz**. Read the arrow as well as the number. A comfortable reserve can hide a decline.
 2. Open **ÜZEMNAPLÓ**. Compare the opening stock, production, consumption and closing stock. Did the plant produce less, or did the shelter use more?
 3. Go to **SZEKTOROK** and inspect the water plant. Follow a worker’s name to **LAKÓK**. Look for fatigue, missed rations and the last assignment.
 4. Read the latest completed day in **NAPLÓ**. Find the council’s preferred solution and the reason given by someone who disagreed.
@@ -384,10 +419,11 @@ For a useful comparison, pick the date a workshop repair was approved. Check out
 
 ## Discord and career
 
-Discord offers another way to follow the same shelter. Where the community bot is available, start with **`/sugo`**. The commands use unaccented Hungarian names.
+The bot has 40 registered commands. Its presence reflects the current shift or a blackout. If a request fails, an error message helps you check the result before retrying. Discord offers another way to follow the same shelter. Where the community bot is available, start with **`/sugo`**. The commands use unaccented Hungarian names.
 
 | Goal | Commands to try |
 | --- | --- |
+| Find a resident on duty | `/muszak` displays the shift, with an optional name, activity or room filter and buttons for the Vault and ballot. Try `/muszak kereses:Víztisztító`. |
 | Check the current shift | `/allapot` for status, `/kockazat` for risks, `/napi` for the daily report |
 | Find a person | `/lakok` for the roster, `/dosszie` by name, `/lakolap` by ID, `/csalad` for family |
 | Catch up | `/naplo` for the log, `/osszefoglalo` for a five-cycle summary, `/holoszalag` for the archive |
@@ -479,6 +515,10 @@ These are proposed directions. Priorities may change as the simulation evolves, 
 
 | Area | What could come next |
 |---|---|
+| **Resident decisions** | Weigh hunger, fatigue, duty, relationships and travel time before choosing a destination. Require a replacement before leaving a critical station. |
+| **Shared conversations** | Give the other resident the choice to accept, decline or suggest a later meeting. Start a conversation only after both arrive. |
+| **Movement and space** | Reserve seats, tools, beds and lift capacity. Replan when a corridor closes and resume a journey after a restart. |
+| **Individual animations** | Give every action a distinct start, loop, interruption and finish, from sampling water to handing over a wrench. Keep the resident recognizable throughout. |
 | **Oral history** | Follow a rumour back to its first public broadcast and compare later versions. |
 | **Living Budapest** | Compare longer periods and explore how a change of control affects the price of supplies. |
 | **Landmarks** | Explore custom ruins of Parliament, the Chain Bridge and the Csepel industrial district. |
